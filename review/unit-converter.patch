@@ -1,0 +1,57 @@
+--- a/unit converter.html	
++++ b/unit converter.html	
+@@ -351,34 +351,37 @@
+ 
+   <!-- <script src="script.js"></script> -->
+   <script>
++    // Factors express one unit in meters, kilograms, square meters, liters or seconds.
++    // Convert through the base unit by multiplying first, then dividing.
+     const conversionData = {
+       length: {
+         units: ["meters", "kilometers", "centimeters", "millimeters", "miles", "yards", "feet", "inches"],
+         factors: {
+-          meters: 1, kilometers: 0.001, centimeters: 100, millimeters: 1000,
+-          miles: 0.000621371, yards: 1.09361, feet: 3.28084, inches: 39.3701
++          meters: 1, kilometers: 1000, centimeters: 0.01, millimeters: 0.001,
++          miles: 1609.344, yards: 0.9144, feet: 0.3048, inches: 0.0254
+         }
+       },
+       weight: {
+         units: ["kilograms", "grams", "milligrams", "pounds", "ounces", "tons"],
+         factors: {
+-          kilograms: 1, grams: 1000, milligrams: 1000000,
+-          pounds: 2.20462, ounces: 35.274, tons: 0.00110231
++          kilograms: 1, grams: 0.001, milligrams: 0.000001,
++          pounds: 0.45359237, ounces: 0.45359237 / 16, tons: 907.18474 // US short tons
+         }
+       },
+       temperature: { units: ["celsius", "fahrenheit", "kelvin"] },
+       area: {
+         units: ["square meters", "square kilometers", "square miles", "square feet", "acres", "hectares"],
+         factors: {
+-          "square meters": 1, "square kilometers": 0.000001, "square miles": 0.000000386102,
+-          "square feet": 10.7639, acres: 0.000247105, hectares: 0.0001
++          "square meters": 1, "square kilometers": 1000000, "square miles": 1609.344 ** 2,
++          "square feet": 0.3048 ** 2, acres: 43560 * 0.3048 ** 2, hectares: 10000
+         }
+       },
+       volume: {
+         units: ["liters", "milliliters", "cubic meters", "cubic feet", "gallons", "pints"],
+         factors: {
+-          liters: 1, milliliters: 1000, "cubic meters": 0.001,
+-          "cubic feet": 0.0353147, gallons: 0.264172, pints: 2.11338
++          liters: 1, milliliters: 0.001, "cubic meters": 1000,
++          "cubic feet": 1000 * 0.3048 ** 3,
++          gallons: 3.785411784, pints: 3.785411784 / 8 // US liquid measures
+         }
+       },
+       time: {
+@@ -463,7 +466,7 @@
+         const baseValue = value * conversionData[currentCategory].factors[fromUnit];
+         result = baseValue / conversionData[currentCategory].factors[toUnit];
+       }
+-      const formattedResult = new Intl.NumberFormat('en-US', { maximumFractionDigits: 6 }).format(result);
++      const formattedResult = new Intl.NumberFormat('en-US', { maximumSignificantDigits: 12 }).format(result);
+       resultDiv.innerHTML = `${value} ${fromUnit} = <strong>${formattedResult} ${toUnit}</strong>`;
+       addToHistory(value, fromUnit, formattedResult, toUnit);
+     }

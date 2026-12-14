@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t" viewBox="0 0 32 32" width="32" height="32">
+  <title id="t">projects</title>
+  <defs/>
+  <rect x="0" y="0" height="32" width="32" rx="9" fill="#11243E"/>
+  <g transform="translate(5 5) scale(0.9166666666666666)">
+    <path d="M3 6V4h7l2 3h9v13H3V6Zm0 4h18" stroke="#7AB6FF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
