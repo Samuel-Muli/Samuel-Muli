@@ -22,21 +22,22 @@
 
 I’m a **mechanical engineer** and a self-taught developer based in **Nairobi, Kenya** 🇰🇪. I design parts in AutoCAD and SOLIDWORKS, experiment with 3D printing and build web apps in JavaScript. If I catch myself doing the same job twice, I’m probably already writing a Python script for it.
 
+<div align="center">
+
 ```js
 const samuel = {
-  design: ["CAD", "UI", "3D"],
-  web: ["React", "Node.js"],
-  bots: "WhatsApp with Baileys",
-  learning: [
-    "TypeScript", "Next.js",
-    "PostgreSQL"
-  ],
-  openTo: [
-    "Freelance", "Collaboration"
-  ],
-  motto: "Form meets function."
+  name      : "Samuel Muli",
+  location  : "Nairobi, Kenya 🇰🇪  (UTC +03:00)",
+  roles     : ["Mechanical Engineer 🔧", "Web Developer 💻", "Designer 🎨"],
+  mindset   : "Build things that are both functional AND beautiful",
+  currently : "Polishing my portfolio & exploring full-stack dev",
+  openTo    : ["Collaborations 🤝", "Freelance 💼", "Cool ideas 💡"],
+  website   : "https://muli-samuel.onrender.com/",
+  life      : () => "Running on 💻, ☕, and ❤️ for petite, tall chocolate queens."
 };
 ```
+
+</div>
 
 **Right now** I’m working on [MS Gaming](https://github.com/Samuel-Muli/ms-gaming), a home for PUBG Mobile players, and refining the visitor analytics on [my portfolio](https://muli-samuel.onrender.com/) with Google Sheets and Apps Script.
 
