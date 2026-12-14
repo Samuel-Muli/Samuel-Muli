@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://muli-samuel.onrender.com/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.mulisamuel.name.ng/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/Samuel-Muli?tab=repositories">Browse my code</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/muli-samuel-442259344">LinkedIn</a>
 </p>
@@ -31,12 +31,12 @@ const samuel = {
   mindset   : "Build things that are both functional AND beautiful",
   currently : "Polishing my portfolio & exploring full-stack dev",
   openTo    : ["Collaborations 🤝", "Freelance 💼", "Cool ideas 💡"],
-  website   : "https://muli-samuel.onrender.com/",
+  website   : "https://www.mulisamuel.name.ng/",
   life      : () => "Running on 💻, ☕, and ❤️ for petite, tall chocolate queens."
 };
 ```
 
-**Right now** I’m working on [MS Gaming](https://github.com/Samuel-Muli/ms-gaming), a home for PUBG Mobile players, and refining the visitor analytics on [my portfolio](https://muli-samuel.onrender.com/) with Google Sheets and Apps Script.
+**Right now** I’m working on [MS Gaming](https://github.com/Samuel-Muli/ms-gaming), a home for PUBG Mobile players, and refining the visitor analytics on [my portfolio](https://www.mulisamuel.name.ng/) with Google Sheets and Apps Script.
 
 <details>
 <summary>☕ What keeps me running?</summary>
@@ -139,10 +139,10 @@ Running on 💻, ☕, and ❤️ for petite, tall chocolate queens.
 
 <h2><img align="middle" width="26" src="./assets/profile/connect.svg" alt=""> &nbsp;Let’s build something</h2>
 
-I’m open to **freelance work and collaborations**. Have a website in mind, a part to model or a task you’d like to automate? [Tell me about your idea](https://muli-samuel.onrender.com/#contact).
+I’m open to **freelance work and collaborations**. Have a website in mind, a part to model or a task you’d like to automate? [Tell me about your idea](https://www.mulisamuel.name.ng/contact).
 
 <p align="center">
-  <a href="https://muli-samuel.onrender.com/"><img width="122" src="./assets/social/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.mulisamuel.name.ng/"><img width="122" src="./assets/social/portfolio.svg" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/muli-samuel-442259344"><img width="123" src="./assets/social/linkedin.svg" alt="LinkedIn"></a>
   <a href="https://wa.me/254705244235"><img width="136" src="./assets/social/whatsapp.svg" alt="WhatsApp"></a>
   <a href="https://x.com/Kithome_SaMu"><img width="63" src="./assets/social/x.svg" alt="X"></a>
